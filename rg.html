@@ -140,33 +140,8 @@
         <h3>[The Reading Group is back for Fall 2026! Note that the time has changed to be 9am-10am EST on Wednesdays.]</h3>
       
 
-      <h4>[November 25th, 2026]</h4>
-        <li>
-          <b>
-              <a href="https://neurips.cc/virtual/2026/poster/151703"> A New Perspective on Target-Conditioned Structural Dynamics for Link Prediction in Dynamic Graphs (NeurIPS 2026)</a>
-          </b>
-          <br> Presenter: <u>Yuanyuan(August) Xu</u> 
-          <a class="btn btn-info btn-xs" data-toggle="collapse" href="#26nov25bio" role="button" aria-expanded="false" aria-controls="collapseExample">
-            Speaker Bio
-          </a>
-          <div class="collapse" id="26nov25bio">
-            <div class="card card-body">
-          Yuanyuan Xu is a Postdoctoral Fellow in the School of Computer Science and Engineering at the University of New South Wales (UNSW), Sydney, Australia. Her research focuses on dynamic graph intelligence, with a recent emphasis on multi-agent systems. She has published over 20 research papers in top-tier venues, including NeurIPS, IEEE TKDE, ACM SIGKDD and AAAI (Oral). She also serves as a reviewer for leading journals and conferences, including NeurIPS and ACM SIGKDD. Her honors include the Google Conference Scholarship, AAAI-26 Scholarship, and recognition as one of the KDD 2026 Best Reviewers.
-            </div>
-          </div>
-          <br> 
-          <a href="https://neurips.cc/virtual/2026/poster/151703"><img src="https://img.shields.io/badge/Paper-link-important"></a> 
-          <a href="https://luckygirl-xu.github.io/"><img src="https://img.shields.io/badge/website-blue"></a>
-          <a class="btn btn-primary btn-xs" data-toggle="collapse" href="#26nov25" role="button" aria-expanded="false" aria-controls="collapseExample">
-              Abstract
-            </a>
-        <div class="collapse" id="26nov25">
-        <div class="card card-body">
-            Dynamic link prediction requires determining whether the historical interactions of a source node provide reliable structural support for a specific target. Existing target-conditioned methods capture such support through structural heuristics such as repeated interactions or co-neighbor overlap, but typically instantiate them as identity-based encodings and inject them as passive token-level features before aggregation. This design is brittle when exact structural encodings are sparse, and the resulting structural signals can be diluted after being concatenated with high-dimensional time and edge features, while their dynamics remain unmodeled. In this paper, we revisit target-conditioned dynamic link prediction from a structural dynamics modeling perspective and propose TCSD, which formulates structural signals as target-conditioned states, evolves them over recent histories, and uses them to guide aggregation. Concretely, we construct hybrid structural states from exact indicators that preserve time-aware repeat and co-neighbor matches, and relaxed indicators that recover latent support beyond exact identity matching. TCSD further models the dynamics of these states to capture temporal consistency within indicators and complementarity across indicators. Instead of treating structural states as passive features, TCSD uses the learned dynamics as aggregation controllers to amplify target-relevant interactions and suppress irrelevant ones. Experiments on sixteen dynamic graphs show that TCSD outperforms ten baselines, achieving up to a 14.27% relative improvement in MRR.
-        </div>
-      </li>
 
-      <h4>[December 2nd, 2026]</h4>
+      <h4>[December 2nd, 2026] (cancelled, to be rescheduled) </h4>
         <li>
           <b>
               <a href="https://openreview.net/forum?id=GJdAM7ZHwu"> Long-Range Spatio-Temporal Graph Propagation Through Oscillations (NeurIPS 2026)</a>
@@ -495,6 +470,33 @@
         <div class="collapse" id="26nov18">
         <div class="card card-body">
         Temporal knowledge graphs are central to many uses of the Semantic Web, but existing completion methods assume the entities, relation names, and timestamps to be reasoned about are already known at training time, restricting each model to a single graph and vocabulary. We propose FITTER, the first fully-inductive structural model for temporal knowledge graph link prediction that supports cross-domain transfer: the inference graph may contain entirely unseen entities, relation names, and timestamps drawn from a different domain. FITTER represents each predicate by its interaction patterns with others and time through encodings of relative rather than absolute ordering; message-passing fuses local and global temporal context to produce vocabulary-agnostic embeddings. We prove the temporal encoding is time-shift invariant and evaluate FITTER on cross-domain, cross-graph transfer over six temporal knowledge graph benchmarks of diverse domains, granularities, and time spans. FITTER consistently outperforms inductive baselines without retraining, indicating that vocabulary-agnostic structural learning is a viable foundation for inference over the heterogeneous knowledge graphs of the Semantic Web. 
+        </div>
+      </li>
+
+
+      <h4>[November 25th, 2026]</h4>
+        <li>
+          <b>
+              <a href="https://neurips.cc/virtual/2026/poster/151703"> A New Perspective on Target-Conditioned Structural Dynamics for Link Prediction in Dynamic Graphs (NeurIPS 2026)</a>
+          </b>
+          <br> Presenter: <u>Yuanyuan(August) Xu</u> 
+          <a class="btn btn-info btn-xs" data-toggle="collapse" href="#26nov25bio" role="button" aria-expanded="false" aria-controls="collapseExample">
+            Speaker Bio
+          </a>
+          <div class="collapse" id="26nov25bio">
+            <div class="card card-body">
+          Yuanyuan Xu is a Postdoctoral Fellow in the School of Computer Science and Engineering at the University of New South Wales (UNSW), Sydney, Australia. Her research focuses on dynamic graph intelligence, with a recent emphasis on multi-agent systems. She has published over 20 research papers in top-tier venues, including NeurIPS, IEEE TKDE, ACM SIGKDD and AAAI (Oral). She also serves as a reviewer for leading journals and conferences, including NeurIPS and ACM SIGKDD. Her honors include the Google Conference Scholarship, AAAI-26 Scholarship, and recognition as one of the KDD 2026 Best Reviewers.
+            </div>
+          </div>
+          <br> 
+          <a href="https://neurips.cc/virtual/2026/poster/151703"><img src="https://img.shields.io/badge/Paper-link-important"></a> 
+          <a href="https://luckygirl-xu.github.io/"><img src="https://img.shields.io/badge/website-blue"></a>
+          <a class="btn btn-primary btn-xs" data-toggle="collapse" href="#26nov25" role="button" aria-expanded="false" aria-controls="collapseExample">
+              Abstract
+            </a>
+        <div class="collapse" id="26nov25">
+        <div class="card card-body">
+            Dynamic link prediction requires determining whether the historical interactions of a source node provide reliable structural support for a specific target. Existing target-conditioned methods capture such support through structural heuristics such as repeated interactions or co-neighbor overlap, but typically instantiate them as identity-based encodings and inject them as passive token-level features before aggregation. This design is brittle when exact structural encodings are sparse, and the resulting structural signals can be diluted after being concatenated with high-dimensional time and edge features, while their dynamics remain unmodeled. In this paper, we revisit target-conditioned dynamic link prediction from a structural dynamics modeling perspective and propose TCSD, which formulates structural signals as target-conditioned states, evolves them over recent histories, and uses them to guide aggregation. Concretely, we construct hybrid structural states from exact indicators that preserve time-aware repeat and co-neighbor matches, and relaxed indicators that recover latent support beyond exact identity matching. TCSD further models the dynamics of these states to capture temporal consistency within indicators and complementarity across indicators. Instead of treating structural states as passive features, TCSD uses the learned dynamics as aggregation controllers to amplify target-relevant interactions and suppress irrelevant ones. Experiments on sixteen dynamic graphs show that TCSD outperforms ten baselines, achieving up to a 14.27% relative improvement in MRR.
         </div>
       </li>
 
