@@ -141,33 +141,7 @@
       
 
 
-      <h4>[December 2nd, 2026] (cancelled, to be rescheduled) </h4>
-        <li>
-          <b>
-              <a href="https://openreview.net/forum?id=GJdAM7ZHwu"> Long-Range Spatio-Temporal Graph Propagation Through Oscillations (NeurIPS 2026)</a>
-          </b>
-          <br> Presenter: <u>Alessio Gravina</u> 
-          <a class="btn btn-info btn-xs" data-toggle="collapse" href="#26dec2bio" role="button" aria-expanded="false" aria-controls="collapseExample">
-            Speaker Bio
-          </a>
-          <div class="collapse" id="26dec2bio">
-            <div class="card card-body">
-              Alessio Gravina is a postdoctoral researcher at the University of Pisa, Italy. He received his PhD cum laude in Computer Science from the University of Pisa, with a thesis on effective information propagation in Graph Neural Networks (GNNs), also referred to as Deep Graph Networks (DGNs). His doctoral research received the Marco Cadoli PhD Thesis Award from AIxIA and the INNS Doctoral Dissertation Award.
-              He has been a research intern with the AI4Sec team at the Huawei Research Center in Munich and a visiting researcher at the University of Cambridge, at IDSIA, and at Stanford University. His research focuses on deep learning for graphs, with particular emphasis on approaches inspired by dynamical systems and neural differential equations. His work has been published in leading international machine learning conferences and journals, including IEEE TNNLS, ICML, ICLR, AAAI, and NeurIPS.
-
-            </div>
-          </div>
-          <br> 
-          <a href="https://openreview.net/forum?id=GJdAM7ZHwu"><img src="https://img.shields.io/badge/Paper-link-important"></a> 
-          <a class="btn btn-primary btn-xs" data-toggle="collapse" href="#26dec2" role="button" aria-expanded="false" aria-controls="collapseExample">
-              Abstract
-            </a>
-        <div class="collapse" id="26dec2">
-        <div class="card card-body">
-          Graph Neural Networks (GNNs) are powerful tools for learning from spatio-temporal data, as interactions in space can be naturally described by a graph structure. However, capturing long-range dependencies becomes substantially harder when information must flow through space and time simultaneously. Most existing approaches extend GNNs from static graphs to temporal settings by alternating propagation between time and space. In this work, we introduce STORM, a differential-equation-inspired GNN that exploits oscillatory dynamics to propagate information effectively in the joint spatio-temporal domain. By combining a wave-equation update with dissipative and external forcing terms, STORM balances conservative and non-conservative dynamics. We provide a bottom-up analysis of the model, highlighting its propagation behavior and stability, and show that STORM is universal. We empirically validate our method on diverse benchmarks, including tasks designed for analyzing long-range spatio-temporal dependencies, real-world forecasting, and a new long-range task inspired by physical simulations. Across these settings, STORM consistently matches or outperforms strong baselines, establishing a new state of the art for long-range spatio-temporal graph learning.
-        </div>
-      </li>
-
+      
 
       <h4>[December 16th, 2026]</h4>
         <li>
@@ -180,8 +154,10 @@
           </a>
           <div class="collapse" id="26dec16bio">
             <div class="card card-body">
-              TBD
-            </div>
+            <b>Benedict Aaron Tjandra</b> is an AI researcher based in London, with interests spanning pretraining, continual learning and information propagation theory. Previously, he was a Senior Research Engineer at Google DeepMind, where he led one of the major modelling streams for Gemini pretraining. He will be joining ElevenLabs to take part in leading their pretraining efforts. Previously, he held various visiting researcher positions at Cambridge, MILA, and EMBL-EBI. He holds an MSc in Advanced Computer Science from the University of Oxford, where he worked with Michael Bronstein on temporal graph learning, and a BA from the University of Cambridge, where he graduated as valedictorian of his cohort.
+            <br>
+            <u>Shenyang Huang</u> (he/him) is a senior ML Research Scientist at LawZero, working on AI safety. Previously he was a postdoctoral scholar at the University of Oxford. He obtained his PhD from McGill University and Mila, focusing on temporal graph learning under the supervision of Prof. Reihaneh Rabbany and Prof. Guillaume Rabusseau. He is interested in representation learning on temporal graphs, anomaly detection, and graph representation learning. He was the Organization Chair for the Temporal Graph Learning Workshop @ NeurIPS 2022. His previous research includes change point detection on temporal graphs, COVID-19 disease modeling with temporal contact graphs, and link prediction on temporal graphs. He also writes <a href="https://medium.com/@shenyanghuang1996">Medium posts</a> about temporal graph learning.
+          </div>
           </div>
           <br> 
           <a href="https://dl.acm.org/doi/10.1145/3770854.3785699"><img src="https://img.shields.io/badge/Paper-link-important"></a> 
@@ -499,6 +475,35 @@
             Dynamic link prediction requires determining whether the historical interactions of a source node provide reliable structural support for a specific target. Existing target-conditioned methods capture such support through structural heuristics such as repeated interactions or co-neighbor overlap, but typically instantiate them as identity-based encodings and inject them as passive token-level features before aggregation. This design is brittle when exact structural encodings are sparse, and the resulting structural signals can be diluted after being concatenated with high-dimensional time and edge features, while their dynamics remain unmodeled. In this paper, we revisit target-conditioned dynamic link prediction from a structural dynamics modeling perspective and propose TCSD, which formulates structural signals as target-conditioned states, evolves them over recent histories, and uses them to guide aggregation. Concretely, we construct hybrid structural states from exact indicators that preserve time-aware repeat and co-neighbor matches, and relaxed indicators that recover latent support beyond exact identity matching. TCSD further models the dynamics of these states to capture temporal consistency within indicators and complementarity across indicators. Instead of treating structural states as passive features, TCSD uses the learned dynamics as aggregation controllers to amplify target-relevant interactions and suppress irrelevant ones. Experiments on sixteen dynamic graphs show that TCSD outperforms ten baselines, achieving up to a 14.27% relative improvement in MRR.
         </div>
       </li>
+
+
+      <h4>[December 2nd, 2026] (cancelled, to be rescheduled) </h4>
+        <li>
+          <b>
+              <a href="https://openreview.net/forum?id=GJdAM7ZHwu"> Long-Range Spatio-Temporal Graph Propagation Through Oscillations (NeurIPS 2026)</a>
+          </b>
+          <br> Presenter: <u>Alessio Gravina</u> 
+          <a class="btn btn-info btn-xs" data-toggle="collapse" href="#26dec2bio" role="button" aria-expanded="false" aria-controls="collapseExample">
+            Speaker Bio
+          </a>
+          <div class="collapse" id="26dec2bio">
+            <div class="card card-body">
+              Alessio Gravina is a postdoctoral researcher at the University of Pisa, Italy. He received his PhD cum laude in Computer Science from the University of Pisa, with a thesis on effective information propagation in Graph Neural Networks (GNNs), also referred to as Deep Graph Networks (DGNs). His doctoral research received the Marco Cadoli PhD Thesis Award from AIxIA and the INNS Doctoral Dissertation Award.
+              He has been a research intern with the AI4Sec team at the Huawei Research Center in Munich and a visiting researcher at the University of Cambridge, at IDSIA, and at Stanford University. His research focuses on deep learning for graphs, with particular emphasis on approaches inspired by dynamical systems and neural differential equations. His work has been published in leading international machine learning conferences and journals, including IEEE TNNLS, ICML, ICLR, AAAI, and NeurIPS.
+
+            </div>
+          </div>
+          <br> 
+          <a href="https://openreview.net/forum?id=GJdAM7ZHwu"><img src="https://img.shields.io/badge/Paper-link-important"></a> 
+          <a class="btn btn-primary btn-xs" data-toggle="collapse" href="#26dec2" role="button" aria-expanded="false" aria-controls="collapseExample">
+              Abstract
+            </a>
+        <div class="collapse" id="26dec2">
+        <div class="card card-body">
+          Graph Neural Networks (GNNs) are powerful tools for learning from spatio-temporal data, as interactions in space can be naturally described by a graph structure. However, capturing long-range dependencies becomes substantially harder when information must flow through space and time simultaneously. Most existing approaches extend GNNs from static graphs to temporal settings by alternating propagation between time and space. In this work, we introduce STORM, a differential-equation-inspired GNN that exploits oscillatory dynamics to propagate information effectively in the joint spatio-temporal domain. By combining a wave-equation update with dissipative and external forcing terms, STORM balances conservative and non-conservative dynamics. We provide a bottom-up analysis of the model, highlighting its propagation behavior and stability, and show that STORM is universal. We empirically validate our method on diverse benchmarks, including tasks designed for analyzing long-range spatio-temporal dependencies, real-world forecasting, and a new long-range task inspired by physical simulations. Across these settings, STORM consistently matches or outperforms strong baselines, establishing a new state of the art for long-range spatio-temporal graph learning.
+        </div>
+      </li>
+
 
     </div>
   </div>
@@ -3792,7 +3797,7 @@ In this survey, we provide a comprehensive review of the latest progress on hete
                   <img src="images/profile.jpg" alt="Shenyang Huang profile picture" class="organizer-photo"/>
                   <h4 class="organizer-name"><a href="https://shenyanghuang.github.io/">Shenyang (Andy) Huang</a></h4>
                   <p>
-                    <u>Shenyang Huang</u> (he/him) is a postdoctoral scholar at the University of Oxford. He obtained his PhD from McGill University and Mila, focusing on temporal graph learning under the supervision of Prof. Reihaneh Rabbany and Prof. Guillaume Rabusseau. He is interested in representation learning on temporal graphs, anomaly detection, and graph representation learning. He was the Organization Chair for the Temporal Graph Learning Workshop @ NeurIPS 2022. His previous research includes change point detection on temporal graphs, COVID-19 disease modeling with temporal contact graphs, and link prediction on temporal graphs. He also writes <a href="https://medium.com/@shenyanghuang1996">Medium posts</a> about temporal graph learning.
+                    <u>Shenyang Huang</u> (he/him) is a senior ML Research Scientist at LawZero, working on AI safety. Previously he was a postdoctoral scholar at the University of Oxford. He obtained his PhD from McGill University and Mila, focusing on temporal graph learning under the supervision of Prof. Reihaneh Rabbany and Prof. Guillaume Rabusseau. He is interested in representation learning on temporal graphs, anomaly detection, and graph representation learning. He was the Organization Chair for the Temporal Graph Learning Workshop @ NeurIPS 2022. His previous research includes change point detection on temporal graphs, COVID-19 disease modeling with temporal contact graphs, and link prediction on temporal graphs. He also writes <a href="https://medium.com/@shenyanghuang1996">Medium posts</a> about temporal graph learning.
                     <br>
                     <span class="organizer-links"><a href="https://shenyanghuang.github.io/">Website</a>, <a href="https://scholar.google.ca/citations?user=ljIXv6kAAAAJ&hl=en">Google Scholar</a>, <a href="https://twitter.com/shenyangHuang">Twitter</a>, <a href="https://www.linkedin.com/in/shenyang-huang/">LinkedIn</a></span>
                   </p>
